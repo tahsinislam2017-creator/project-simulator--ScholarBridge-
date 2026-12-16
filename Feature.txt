@@ -1,1 +1,3 @@
 view all registered users
+view the admin dashboard
+Log in to admin account
