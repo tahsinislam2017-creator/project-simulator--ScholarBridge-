@@ -1,1 +1,2 @@
 view the admin dashboard
+Log in to admin account
