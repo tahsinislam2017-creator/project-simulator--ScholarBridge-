@@ -1,0 +1,2 @@
+description: ScholarBridge can identify professors whose research is relevant to my interests.
+Acceptance Criteria: The research-interest screen provides fields for research domain and keywords. The user can submit the entered information and proceed to professor recommendations.
