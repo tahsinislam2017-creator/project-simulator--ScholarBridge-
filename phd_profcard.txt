@@ -1,0 +1,2 @@
+description: I can quickly discover professors whose research aligns with my interests.
+acceptance criteria: The match feed displays professor cards and a match percentage. The score is presented in relation to research-domain, keyword, and publication relevance.
