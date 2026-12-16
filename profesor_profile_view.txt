@@ -1,0 +1,2 @@
+description: I can assess the professor's research background before contacting them.
+acceptance criteria: Selecting a professor card opens a profile containing the available research domain, publications, and university information.
