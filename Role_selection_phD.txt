@@ -1,0 +1,2 @@
+Feature 1: Master's Aspirant – View my personalized dashboard
+Feature 2: Track saved scholarships, application statuses, and recommendations
