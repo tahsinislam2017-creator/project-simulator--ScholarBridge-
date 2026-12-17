@@ -1,0 +1,2 @@
+Feature 1: Admin – View platform analytics
+Feature 2: Overview of user activity, application metrics, and engagement trends
