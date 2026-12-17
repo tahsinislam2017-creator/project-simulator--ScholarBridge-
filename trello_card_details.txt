@@ -1,0 +1,30 @@
+Project Name: ScholarBridge
+Project Type: Academic Scholarship and Professor Matching Platform
+
+Purpose:
+This document contains the serial numbers, titles, descriptions, assigned members, and progress statuses of the user stories maintained on the ScholarBridge Trello board.
+
+#CARD ID: SB-001,SB-003,SB-002
+FEATURE: PhD Aspirant – Create an account,PhD Aspirant – View my profile,PhD Aspirant – Log in to my account.
+DESCRIPTION: I can register on ScholarBridge and use the PhD aspirant features,I can review the personal and academic information associated with my account.,I can access my saved information, recommendations, and application activity.
+Member: Susmita Roy
+
+#CARD ID: SB-007,SB-010,SB-011
+FEATURE:PhD Aspirant – Enter my research interests, domain, and keywords,PhD Aspirant – View matched professor cards.,PhD Aspirant – View a professor's profile.
+DESCRIPTION:ScholarBridge can identify professors whose research is relevant to my interests,I can quickly discover professors whose research aligns with my interests,I can assess the professor's research background before contacting them
+Member: Tashin Islam
+
+#CARD ID: SB-012,SB-030,SB-024
+FEATURE: Master's Aspirant – Create an account,Master's Aspirant – View my profile,Master's Aspirant – Browse scholarships.
+DESCRIPTION:I can register on ScholarBridge and use the Master's aspirant features,I can discover scholarship opportunities offered by universities in different countries and fields,I can review the academic and personal information used for scholarship discovery.
+Member: Sahadat Hossain Raheeb
+
+#CARD ID: SB-002,SB-005,SB-025
+FEATURE: Admin – Log in to my admin account,Admin – View the admin dashboard,Admin – View all registered users.
+DESCRIPTION: Admin – Log in to my admin account,Admin – View the admin dashboard,Admin – View all registered users,I can see an overview of platform activity in one place
+Member: Shohan Bhuiyan
+
+#CARD ID: SB-019,SB-017,SB-021
+FEATURE: Master's Aspirant – Compare scholarships,Master's Aspirant – View my personalized dashboard,Admin – View platform analytics
+DESCRIPTION: I can evaluate different opportunities and make an informed choice,I can see important recommendations and activities in one place,I can understand how the platform is being used.
+Member: Yeamina Bashar
