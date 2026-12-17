@@ -1,0 +1,2 @@
+Feature 1: Master's Aspirant – Compare scholarships
+Feature 2: Side-by-side comparison of eligibility, funding, and deadlines
