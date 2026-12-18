@@ -1,1 +1,2 @@
+Feature 1: PhD Aspirant - Onboarding step 2 & profile view
 Feature 2: Academic background setup, research interests and profile preview
