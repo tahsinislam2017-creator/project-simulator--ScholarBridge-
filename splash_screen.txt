@@ -1,0 +1,1 @@
+Feature 1: PhD Aspirant - Splash screen and intital app launch
