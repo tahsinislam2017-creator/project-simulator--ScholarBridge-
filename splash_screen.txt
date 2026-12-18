@@ -1,0 +1,2 @@
+Feature 1: PhD Aspirant - Splash screen and intital app launch
+Feature 2: Branded loading state, quick routing, and session check
